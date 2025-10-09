@@ -1,0 +1,16 @@
+train是训练代码
+detect是测试代码
+detect_pro是给检测框编号以及统计面积的测试代码
+detect_view是显示标注内容的测试代码
+
+数据集在datasets中
+在datasets/trainset中：
+ch是将编号为4的转换为0，因为标注中没有0而编号从0开始
+change是转换标注格式为obb格式的
+move是分层抽样的代码，整个数据集选取5分之1选为测试集
+tj是统计类别数量的代码
+
+训练和测试的结果都会在runs/obb里
+目前最好的结果是train19
+
+初始模型在weights里

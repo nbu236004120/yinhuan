@@ -1,0 +1,7 @@
+train:  C:\Users\28236\Desktop\yinhuanshibie\yihuanshibie\datasets\trainset\images # train images (relative to 'path') 4 images
+val: C:\Users\28236\Desktop\yinhuanshibie\yihuanshibie\datasets\testset\images  # val images (relative to 'path') 4 images
+
+nc: 4
+
+# class names
+names: ['0','1','2','3']
